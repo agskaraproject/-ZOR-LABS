@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://bagaskara0811.github.io/-ZOR-LABS/sitemap.xml
+Sitemap: https://agskaraproject.github.io/-ZOR-LABS/sitemap.xml
