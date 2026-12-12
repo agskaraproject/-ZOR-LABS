@@ -16,12 +16,10 @@
 @media(max-width:760px){.hero-intro-actions{gap:20px}.hero-order-button{padding:15px 17px}}
 
 
-/* Dedicated, always-visible order panel above the homepage dashboard */
-.order-strip{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:17px 10%;background:#c8f169;color:#101114;border-bottom:1px solid rgba(16,17,20,.12)}
-.order-strip-copy{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
-.order-strip-label{font-size:9px;font-weight:700;letter-spacing:.13em;opacity:.7}
-.order-strip-copy strong{font-family:var(--font-head);font-size:14px;letter-spacing:.02em}
-.order-strip-button{display:inline-flex;align-items:center;justify-content:center;gap:28px;padding:12px 16px;background:#101114;color:#f4f3ef;font-size:10px;font-weight:700;letter-spacing:.1em;white-space:nowrap;transition:transform .2s,background .2s}
-.order-strip-button span{color:#c8f169;font-size:16px}
-.order-strip-button:hover{background:#30312e;transform:translateY(-1px)}
-@media(max-width:760px){.order-strip{padding:14px 6%;gap:12px}.order-strip-copy{display:flex;flex-direction:column;align-items:flex-start;gap:4px}.order-strip-copy strong{font-size:12px}.order-strip-label{font-size:8px}.order-strip-button{padding:12px 13px;gap:12px;font-size:9px}}
+/* Compact order button below the navigation */
+.order-strip{display:flex;justify-content:flex-end;padding:10px 10%;background:#101114}
+.order-strip-button{display:inline-flex;align-items:center;justify-content:center;gap:18px;padding:9px 14px;border:1px solid #c8f169;background:transparent;color:#f4f3ef;font-size:10px;font-weight:700;letter-spacing:.08em;white-space:nowrap;transition:background .2s,color .2s}
+.order-strip-button span{color:#c8f169;font-size:14px}
+.order-strip-button:hover{background:#c8f169;color:#101114}
+.order-strip-button:hover span{color:#101114}
+@media(max-width:760px){.order-strip{padding:8px 6%}.order-strip-button{padding:8px 12px;font-size:9px;gap:12px}}
